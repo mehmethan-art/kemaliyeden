@@ -1,0 +1,62 @@
+# Kemaliye (Eğin) rehberi
+> Erzincan'a bağlı Kemaliye (eski adı Eğin, Ermenice Agn) için bağımsız gezi, kültür, doğa ve tarih rehberi. Her bilgi numaralı kaynağa bağlıdır. Fotoğraflar Mehmethan Özer'in.
+
+## Kısa olgular
+- Eğin, 21 Ekim 1922 tarihli Bakanlar Kurulu kararıyla Kemaliye oldu. 1938'den beri Erzincan'a bağlı. Nüfus 2025: 4.484.
+- Turistik Doğu Ekspresi Kemaliye'de değil İliç'te (yaklaşık 39 km), yalnızca Kars-Ankara yönünde 3 saat durur. Klasik Doğu Ekspresi Bağıştaş'ta durur, Kemaliye araçla yaklaşık 40 dakika.
+- Taş Yol 1870'lerde başladı, 2002'de açıldı. Yaygın bilgi 7 km ve 38 tünel, başka ölçümler de var.
+- Kemaliye Müzesi eski Surp Kevork Ermeni Kilisesi'dir (1870'ler), 1915'te halı atölyesi, 1999'da müze oldu.
+- Fil Mohini'nin iskeleti Kemaliye'deki Ali Demirsoy Doğa Tarihi Müzesi'ndedir.
+- Hypericum kemaliyense yalnızca Kemaliye'den bilinir.
+- Lök yalnızca kuru dut ve cevizdir.
+- UNESCO Geçici Listesi 2021 (Dünya Mirası değil, aday), Cittaslow 26 Mart 2022, UN Tourism geliştirme programı 2023.
+- Taş Yol 15 Ekim 2026'daki heyelanda kapandı. 25 Aralık 2026'da açıldığına dair ayrı duyuru bulunamadı. 10 Aralık 2026'da buzla kaplıydı (İHA).
+
+## Sayfalar
+- [Kemaliye Eğin rehberi](https://kemaliyeden.com/): Kemaliye (Eğin) gezi rehberi: Karanlık Kanyon, Taş Yol, az bilinen köyler, Doğu Ekspresi ile ulaşım ve Divriği, Arapgir, Harput rotaları.
+- [Kemaliye’de herkesin yanından geçtiği on altı ayrıntı](https://kemaliyeden.com/izler.html): Kemaliye’de bilmeden geçip gidilen on altı ayrıntı: yılanlı anahtar deliği, suyun altındaki köprü, bin yıllık ağaç, Nehru’nun fili.
+- [Turistik Doğu Ekspresi ile Kemaliye: İliç molasında ne yapılır?](https://kemaliyeden.com/turistik-dogu-ekspresi.html): Turistik Doğu Ekspresi Kemaliye’de değil İliç’te durur. Üç saatlik molada Kemaliye’ye yetişmenin gerçek hesabı, 2026–2027 saatleri ve tam gün kalmanın yolu.
+- [Kemaliye köyleri: gezilecek köyler ve eski adları](https://kemaliyeden.com/koyler.html): Kemaliye’nin görülmeye değer köyleri, köylerin eski ve yeni adları ve 1841 nüfus defterindeki karşılıkları tek sayfada.
+- [Günyolu köyü, Kemaliye: Kercini’nin dört mevsimi](https://kemaliyeden.com/gunyolu.html): Kemaliye’nin Günyolu köyü, eski adıyla Kercini: nerede, nasıl gidilir, hangi mevsim nasıl. Köyden birinin beş yıl boyunca çektiği fotoğraflarla.
+- [Kemaliye’ye ne zaman gidilir? Ay ay fotoğraflı rehber](https://kemaliyeden.com/mevsimler.html): Kemaliye’ye gitmek için en iyi zaman, ay ay. Çiçek, dut, tekne, sonbahar ve ilk kar için gerçek tarihli fotoğraflarla.
+- [Kemaliye’nin doğası: endemik türler, Mavi Dere, mağaralar](https://kemaliyeden.com/doga.html): Adını Kemaliye’den alan bitki ve fosil, dünyada yalnız burada bilinen türler, bakır mineraliyle maviye dönen dere, bin yaşında sakız ağacı ve bir filin iskeleti.
+- [Karasu, Karanlık Kanyon ve Eğin’in köprüleri](https://kemaliyeden.com/nehir.html): Karanlık Kanyon nasıl oluştu, Eğin’de köprüler neden hep yıkıldı, Başpınar halkı kendi köprüsü için neden otuz yıl uğraştı?
+- [Eğin evi: kat kat anlatım, kapı tokmakları ve su değirmeni](https://kemaliyeden.com/ev.html): Eğin evleri neden üç katlı, damda neden dut kurur, kapıda neden iki tokmak var? Evin yerel dilini öğrenip sokakta okuyun.
+- [Kemaliye mutfağı: lök, beş ateş, dut ve unutulan yemekler](https://kemaliyeden.com/mutfak.html): Kemaliye’de ne yenir? Lökün gerçek tarifi, dutun her hâli, Eğin’in eski Türk ve Ermeni sofralarından bugün az bilinen yemekler.
+- [Eğin halısı ve gazenne dokuması: tarihi, özellikleri](https://kemaliyeden.com/hali.html): Eğin halısı nasıl tanınır, kim başlattı, şirket nasıl kuruldu? Mavi atkılı halı ve coğrafi işaretli gazenne dokumasının kaynaklı hikâyesi.
+- [Eğin çarşısı ve gurbet: 990 dükkân, kasaplar ve amiralar](https://kemaliyeden.com/carsi.html): 1845’te Eğin çarşısında kaç dükkân vardı, Eğinli neden kasap oldu, İstanbul’u finanse eden aileler hangi köyden çıktı?
+- [Eğin türküleri, sıra gezme ve Kemaliye’nin iki şairi](https://kemaliyeden.com/turku.html): Elagözlü nedir, sıra gezmede yüzük oyunu nasıl oynanır, Eğin’de neden bağlama değil keman çalınır? Enver Gökçe ve Ahmet Kutsi Tecer’in köyleri.
+- [Eğin’in hafızası: 1841 defteri, gurbet ve maniler](https://kemaliyeden.com/hafiza.html): 1841 nüfus defterine göre Eğinliler nereye göç etti, ne iş yaptı, nasıl lakaplar taktı. Kemaliye tarihinin az bilinen yüzü.
+- [Eğin sülale adları 1841: ailenizi arayın](https://kemaliyeden.com/sulaleler.html): 1841 Eğin nüfus defterindeki yüzlerce aile ve sülale adı, mahalle mahalle, köy köy. Kemaliyeli atalarınızı arayın.
+- [Eğin’i kim nasıl gördü? Seyyahların gözünden Kemaliye](https://kemaliyeden.com/seyyahlar.html): Evliya Çelebi’den Moltke’ye, Huntington’dan Kâzım Karabekir’e kadar dört yüzyılda Eğin’den geçenlerin anlattıkları, asıl kaynaklarıyla.
+- [Agn’ın hafızası: Eğin’in Ermenileri ve Hayhurumları](https://kemaliyeden.com/komsular.html): Eğin’in Ermeni ve Ermenice konuşan Ortodoks halkı kimdi, hangi köylerde yaşadı, nereye gitti? Kaynaklı ve sade bir anlatım.
+- [Eğin düğünü: kına, kapanan kapı ve eski âdetler](https://kemaliyeden.com/dugun.html): Eski Eğin düğünü nasıl yapılırdı? Kına gecesi, damadın giydirilmesi, gelinin kapısındaki pazarlık ve doğum âdetleri.
+- [Eğin’de ne giyilirdi: manusa, taghik, fes ve altın](https://kemaliyeden.com/giysi.html): Eski Eğin’in kadın ve erkek giysileri. Manusa kumaşı, sikke dikili başlıklar, çoban yakası kürk ve İstanbul modası.
+- [Eğin mahkeme defterleri: 1830’larda gündelik hayat](https://kemaliyeden.com/mahkeme.html): Eğin’in 36 mahkeme defteri neler anlatır? Kayıp katırlar, Kudüs yolcuları, bir saatin fiyatı ve eşkıyalıktan paşalığa yükselen Eğinli.
+- [Kemaliye’nin dilek yerleri ve efsaneleri](https://kemaliyeden.com/ziyaret.html): Eğin köylerinde dilek taşları, şifalı sayılan sular ve Müslümanlarla Hristiyanların birlikte gittiği ziyaret yerleri.
+- [Eğin’in eski okulları, gazeteleri ve ilk tiyatrosu](https://kemaliyeden.com/okul.html): 1847’den 1915’e Eğin ve köylerinde okullar, kız okulları, el yazması gazeteler ve 1873’te sahnelenen ilk oyun.
+- [Eğin ağzı: uzun söylenen kelimeler](https://kemaliyeden.com/agiz.html): Kemaliye ağzının özelliği nedir? 32 köyde 48 kişiden derlenen, eski Türkçenin uzun seslerini saklayan 43 kelime.
+- [Kemaliye tarihi: 225 milyon yıldan bugüne zaman çizgisi](https://kemaliyeden.com/zaman.html): Eğin’den Kemaliye’ye tarih, tek sayfada: Roma sınırı, Osmanlı, yaycılar, köprüler, gurbet, 1922 ad değişikliği, Keban, UNESCO.
+- [Kemaliye kütüphanesi: akademik kaynaklar ve tartışmalı bilgiler](https://kemaliyeden.com/kutuphane.html): Kemaliye (Eğin) üzerine tezler, makaleler, seyahatnameler ve Ermenice hafıza arşivleri. Ayrıca kaynakların anlaşamadığı on bilgi.
+- [Apçağa’da iki saat: köyü yavaş gezmek](https://kemaliyeden.com/yavas.html): Apçağa nasıl gezilir? Otobüsten inip fotoğraf çekmek yerine iki saat yürümek, bir kapıdan su istemek, Dostluk Yolu’ndan Sırakonak’a çıkmak.
+- [Kemaliye rotaları: araba, motosiklet ve yürüyüş](https://kemaliyeden.com/rotalar.html): Kemaliye, Munzur, Pülümür ve Divriği’yi bağlayan altı günlük halka, motorcular için Taş Yol, yarım günlük yürüyüşler ve yol durumu.
+- [Kemaliye’de az bilinen yerler: haritadaki sessiz noktalar](https://kemaliyeden.com/az-bilinen.html): Lökhane ve Kadıgölü dışında Kemaliye’de nereye gidilir? Yerlilerin haritaya koyduğu seyir noktaları, kamp yerleri, küçük müzeler ve çay molaları.
+- [Kemaliye’de kamp ve karavan](https://kemaliyeden.com/kamp.html): Kemaliye’de çadır ve karavan nereye kurulur? Köy kamp yerleri, yüksek yaylalar, ayı ve yılan uyarısı, ateş ve su.
+- [Kemaliye’nin ödülleri ve unvanları: UNESCO, Cittaslow, UN Tourism](https://kemaliyeden.com/unvanlar.html): Kemaliye UNESCO Dünya Mirası mı? Cittaslow ne demek? Uluslararası kuruluşların Kemaliye hakkında verdiği kararlar ve gerçekte ne anlama geldikleri.
+- [Kemaliye’nin canlıları: bitkiler, kelebekler, kuşlar, yılanlar](https://kemaliyeden.com/canlilar.html): Kemaliye’de kaç tür yaşıyor? Ali Demirsoy ve öğrencilerinin araştırmalarından derlenen flora ve fauna sayıları.
+- [Kemaliye videoları ve Instagram hesapları](https://kemaliyeden.com/izle.html): Kemaliye’yi en iyi anlatan YouTube videoları, eski TRT görüntüleri, motor sürüşleri ve köy köy Instagram etiketleri.
+- [Kemaliye haberleri](https://kemaliyeden.com/haberler.html): Kemaliye ve köylerinden kültür, yol, doğa ve turizm haberleri. Tarihli, kaynaklı, kısa.
+- [Eğin’in tozlu rafı: başka yerde okumayacağınız hikâyeler](https://kemaliyeden.com/raf.html): 1870’lerde Eğin’de bir gece, 1898 tarihli yetim halısı, damda koşan at, Hereke’nin ardındaki aile. Eski kitap ve arşivlerden.
+- [Kemaliye ve Eğin üzerine kitaplar: nerede okunur?](https://kemaliyeden.com/kitaplar.html): Eğin’i anlatan gezi kitapları, tezler, Ermenice hatıra kitapları ve Kemaliye monografileri. Hangisi internette ücretsiz, hangisi kütüphanede.
+- [Turistik Doğu Ekspresi’nden Güneydoğu ve Karadeniz turları](https://kemaliyeden.com/turlar.html): Turistik Doğu Ekspresi ile Kars, dönüşte Kemaliye, oradan Mardin ve Göbeklitepe’ye ya da Trabzon’a. Gün gün yedi uzun tur planı.
+- [Köklerinizi Kemaliye’de arayın: dedenizin köyü nerede?](https://kemaliyeden.com/kokler.html): Ailesi Eğin’den, Kemaliye’den gelenler için: köyün eski adını, 1841 defterindeki lakabı ve köyde karşılayacak birini bulma yolu.
+- [Eğin sözü: Kemaliye’ye gelen misafirin verdiği söz](https://kemaliyeden.com/soz.html): Palau ve Yeni Zelanda ziyaretçilerinden söz istiyor. Kemaliye’nin de bir misafir sözü olsun: kapı, su, taş, sessizlik ve fotoğraf üzerine sekiz cümle.
+- [Dünyada Kemaliye’ye benzeyen yerler ve onlardan öğrenebileceklerimiz](https://kemaliyeden.com/akrabalar.html): Yunanistan’da Zagori, Japonya’da Kumano, Faroe Adaları, Hebridler. Gurbetle, taşla ve az nüfusla yaşayan yerler Kemaliye’ye ne öğretir?
+- [Kemaliye cep kâğıdı: çevrimdışı tek sayfa](https://kemaliyeden.com/cep.html): Telefon çekmediğinde işe yarayacak tek sayfa: numaralar, mesafeler, tren saatleri, bir günlük ve iki günlük plan.
+- [Kemaliye’de nerede kalınır? Oteller, konaklar, pansiyonlar](https://kemaliyeden.com/konaklama.html): Kemaliye’de kalınacak yerler: merkezdeki oteller ve konaklar, Ariki’deki pansiyonlar, öğretmenevi, köy konukevi ve çadır alanları. Telefon ve harita bağlantılarıyla.
+- [Kemaliye’de ne yenir, nerede yenir? Lokantalar ve yöresel yemekler](https://kemaliyeden.com/yemek.html): Kemaliye’de yemek: yöresel yemek yapan lokantalar, lök, Eğin piyazı, badişli çorba, kör dolma, Apçağa ve kanyon durakları, harita bağlantılarıyla.
+- [Kemaliye’ye nasıl gidilir? Kaç km, minibüs saatleri, uçak, tren](https://kemaliyeden.com/ulasim.html): Kemaliye’ye ulaşım: Erzincan, Elazığ, Malatya, Sivas, Ankara ve İstanbul’dan kaç km, minibüs saatleri, en yakın havaalanları, tren ve yol uyarıları.
+- [Kemaliye’de eczane, banka, market, akaryakıt ve önemli telefonlar](https://kemaliyeden.com/ihtiyac.html): Kemaliye’de ne nerede: hastane, eczane, banka, PTT, market, akaryakıt, tamirci, park, önemli telefonlar, aylık sıcaklıklar ve valize konacaklar.
+- [Kemaliye’de ne yapılır? Tekne, via ferrata, müzeler, şenlik](https://kemaliyeden.com/yapilacaklar.html): Kemaliye’de yapılacaklar: Karanlık Kanyon’da tekne ve kano, via ferrata, cip turu, müzelerin günleri ve saatleri, temmuzdaki şenlik.
+- [Kemaliye çevresinde ne yenir, nerede kalınır? Arapgir, Divriği, İliç, Keban](https://kemaliyeden.com/cevre.html): Kemaliye’ye yakın ilçelerde lokanta ve oteller: Arapgir, İliç, Divriği, Çemişgezek ve Keban. Mesafeler, yöresel yemekler ve harita bağlantıları.
+- [Kemaliye hakkında en çok sorulanlar, kısa cevaplarla](https://kemaliyeden.com/sorular.html): Kemaliye (Eğin) nerede, kaç km, nerede kalınır, ne yenir, minibüs kaçta, nüfusu kaç, Taş Yol açık mı? En çok aranan sorulara kısa ve kaynaklı cevaplar.
