@@ -16,6 +16,10 @@
 - [Kemaliye gezilecek yerler ve gezi rehberi (Eğin)](https://kemaliyeden.com/): Kemaliye (Eğin) gezi rehberi: gezilecek yerler, Karanlık Kanyon, Taş Yol, az bilinen köyler, Doğu Ekspresi ile ulaşım ve Divriği, Arapgir, Harput rotaları.
 - [Kemaliye gezilecek yerler: 15 durak ve 3 günlük plan](https://kemaliyeden.com/gezilecek-yerler.html): Kemaliye’de gezilecek yerler: Karanlık Kanyon, Taş Yol, Kadıgölü, müzeler, Apçağa, Sırakonak ve Ocak. Bir, iki ve üç günlük gezi planıyla.
 - [Karanlık Kanyon: nerede, nasıl gezilir, tekne turu ve Taş Yol](https://kemaliyeden.com/karanlik-kanyon.html): Karanlık Kanyon nerede, nasıl gidilir, tekne turu kaç dakika, Taş Yol tehlikeli mi? Kemaliye’deki kanyonun gezi rehberi, ölçüleri ve hikâyesi.
+- [Kemaliye Taş Yol: açık mı, kaç tünel, nasıl geçilir?](https://kemaliyeden.com/tas-yol.html): Kemaliye Taş Yol açık mı, kaç kilometre, kaç tünel var, arabayla geçilir mi? Karanlık Kanyon’daki yolun güncel durumu, ölçüleri ve hikâyesi.
+- [Kemaliye nerede, hangi ilin ilçesi? Eğin ne demek?](https://kemaliyeden.com/kemaliye-nerede.html): Kemaliye Erzincan’ın ilçesi, eski adı Eğin. Haritada yeri, komşuları, Eğin adının anlamı ve 1922’de neden Kemaliye olduğu.
+- [Apçağa köyü nerede? Gezilecek yerler ve gidiş](https://kemaliyeden.com/apcaga.html): Apçağa köyü nerede, Kemaliye’ye kaç km, ne görülür, ne yenir? “Orda bir köy var uzakta” şiiriyle anılan köyün kısa gezi rehberi.
+- [Kemaliye kaç km? Erzincan, Elazığ, Malatya, Sivas mesafeleri](https://kemaliyeden.com/kac-km.html): Kemaliye Erzincan’a 164, Elazığ’a 145, Malatya’ya 175, Divriği’ye 90 km. On iki yerden mesafe, süre ve hangi yoldan gidileceği.
 - [Kemaliye rehberi: Yolculuğu planla](https://kemaliyeden.com/planla.html): Kemaliye’ye nasıl gidilir, nerede kalınır, ne zaman gelinir? Yolculuğu kurmak için gereken her şey.
 - [Kemaliye rehberi: Gez](https://kemaliyeden.com/gez.html): Kemaliye’nin köyleri, kanyonu, yürüyüş ve motor rotaları, doğası ve haritada az bilinen durakları.
 - [Kemaliye rehberi: Kültür](https://kemaliyeden.com/kultur.html): Eğin evi, sofrası, halısı, türküsü, düğünü ve çarşısı. Kemaliye’nin yaşayan kültürü.
@@ -70,3 +74,4 @@
 - [Kemaliye Cittaslow: sakin şehir ne demek, burada ne değişti?](https://kemaliyeden.com/cittaslow.html): Kemaliye 2022’den beri Cittaslow üyesi. Ölçütler, 100 Kemaliyelinin anketi, 2023 ödülü ve ziyaretçiye düşen pay.
 - [Ahmet Kutsi Tecer ve Apçağa: “Orda bir köy var uzakta” hangi köy?](https://kemaliyeden.com/ahmet-kutsi-tecer.html): Şairin eşi Apçağa dedi, kızı bütün köyler dedi. Ahmet Kutsi Tecer’in Kudüs’ten Sivas’a uzanan hayatı ve Apçağa’daki kültür evi.
 - [Enver Gökçe: Çit köyünün şairi ve Eğin türküleri](https://kemaliyeden.com/enver-gokce.html): Kemaliye’nin Çit köyünde doğan şair Enver Gökçe. Eğin türküleri tezi, hapis ve sürgün yılları, köyündeki anı evi.
+- [Hakkında: Kemaliyeden’i kim, nasıl hazırlıyor?](https://kemaliyeden.com/hakkinda.html): Kemaliyeden.com bağımsız bir Kemaliye rehberidir. Kim hazırlıyor, bilgiler nasıl kontrol ediliyor, fotoğraflar kimin, yapay zekâ nerede kullanılıyor?
